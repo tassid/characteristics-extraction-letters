@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$USER_HOME$/characteristics-extraction-letters">
+      <excludeFolder url="file://$USER_HOME$/characteristics-extraction-letters/.venv" />
+      <excludeFolder url="file://$USER_HOME$/characteristics-extraction-letters/MAIUSCULAS" />
+    </content>
+    <orderEntry type="jdk" jdkName="Python 3.13 virtualenv at ~/PyCharmMiscProject/.venv" jdkType="Python SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
